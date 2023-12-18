@@ -29,4 +29,4 @@ https://youtu.be/Lkq6GFwYtgM
 ## VGA adapter and some code inspiration
 * https://github.com/ajitpawar/helicopter-game/tree/c2f4bb9de50fc5924620f61fb918dcb710f33665
 * https://www.instructables.com/Snake-on-an-FPGA-Verilog/
-## ChatGPT used to help with some code creation, comments, and creation of this wiki
+ChatGPT used to help with some code creation, comments, and creation of this wiki
